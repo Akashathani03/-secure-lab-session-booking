@@ -1,0 +1,15 @@
+# Local credentials
+.env
+.env.*
+*.env
+*.key
+*.pem
+keys/
+
+# Python
+.venv/
+__pycache__/
+
+# Frontend
+node_modules/
+dist/

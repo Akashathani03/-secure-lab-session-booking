@@ -45,6 +45,8 @@ npm run dev
 
 Open http://127.0.0.1:5173.
 
+If Windows already uses or forwards port 5173, run `npm run dev -- --port 5174` in Terminal 3 and open http://127.0.0.1:5174.
+
 ## Windows setup
 
 Install Python 3.10+ and Node.js 20+. Open the extracted project folder in VS Code. Run these commands in PowerShell from the project root.

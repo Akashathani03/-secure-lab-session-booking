@@ -55,7 +55,6 @@ function App() {
   return (
     <main>
       <header>
-        <p className="course">BMSCE / CNS AAT 1</p>
         <h1>Lab Session Booking</h1>
         <p>Choose a session and enter your USN to reserve it.</p>
       </header>

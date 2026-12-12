@@ -1,6 +1,6 @@
 # Secure Lab Session Booking
 
-BMSCE CNS AAT 1 prototype using React, FastAPI, Python TCP sockets and AES-256-GCM.
+A lab session booking prototype using React, FastAPI, Python TCP sockets and AES-256-GCM.
 
 React sends an HTTP request to FastAPI through Vite's local proxy. FastAPI opens a TCP connection to the booking server. The booking request and reply are encrypted before they are written to that socket. The demo uses loopback addresses and a shared key. Restarting the TCP server clears all bookings.
 
@@ -86,7 +86,7 @@ npm run dev
 
 Open http://127.0.0.1:5173.
 
-## AAT demonstration
+## Booking demonstration
 
 1. Open two tabs before making any booking. Select the same session in both.
 2. Enter a different sample USN in each tab. Submit both bookings. One gets **Booking confirmed**, and the other gets **Slot already booked**. Use the TCP server terminal to show the decrypted requests and encrypted reply status.
@@ -97,4 +97,4 @@ Open http://127.0.0.1:5173.
 - TCP provides an ordered byte stream. A four-byte length prefix marks the end of each encrypted frame even if it arrives in pieces.
 - AES-GCM uses a fresh nonce for each request and reply and checks whether each encrypted payload was changed.
 - A separate thread handles each TCP connection. A lock covers the availability check and booking together, so two requests cannot reserve the same session.
-- The demo displays decrypted USNs in the TCP terminal for the assignment. Use sample USNs when presenting.
+- The demo displays decrypted USNs in the TCP terminal. Use sample USNs when presenting.
